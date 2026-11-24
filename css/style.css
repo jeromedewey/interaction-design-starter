@@ -160,3 +160,19 @@ footer {
   max-width: 1600px;
   margin: 0 auto;
 }
+
+#chapter-8-thechoice{ 
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.beat-20-buttons{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+
+
