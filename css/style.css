@@ -121,7 +121,6 @@ footer {
 }
 
 
-
 /* ---------------------------------------------------------------------
    YOUR STYLES
    Write your own rules below this line.
@@ -161,6 +160,9 @@ footer {
   margin: 0 auto;
 }
 
+
+/*BUTTON DESIGN*/
+
 #chapter-8-thechoice{ 
   display: flex;
   align-items: center;
@@ -173,6 +175,56 @@ footer {
   align-items: center;
   flex-direction: column;
 }
+
+#beat-20-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#beat-20-buttons p {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#beat-20-buttons button {
+    width: 180px;
+    padding: 14px 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+  }
+
+
+
+/*MAKES THE BUTTONS HOVER and colouring*/
+
+#foldbtn:hover {
+    transform: translateY(-2px);
+}
+
+#callbtn:hover {
+  transform: translateY(-2px)
+}
+
+#foldbtn {
+    transition: all 0.3s ease;
+}
+
+
+
+
+
 
 
 
