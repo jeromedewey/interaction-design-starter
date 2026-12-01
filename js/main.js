@@ -16,6 +16,17 @@ foldBtn.addEventListener("click", function(){
 });
 
 
+const tl = gsap.timeline({
+  scrollTrigger: {
+    trigger: "#chapter-6-thegame",
+    pin: true,
+    start: "top top",
+    end: "+=1200%",
+    scrub: 1,
+  },
+});
 
+// Beat-06-thetable
+tl.from(div class="card" id="p1fc", { autoAlpha: 0, y: 40});
 
 

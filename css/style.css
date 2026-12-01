@@ -211,15 +211,60 @@ footer {
 
 #foldbtn:hover {
     transform: translateY(-2px);
+    border: 1px solid red;
+    color: red;
 }
-
 #callbtn:hover {
-  transform: translateY(-2px)
+  transform: translateY(-2px);
+  border: 1px solid goldenrod;
+  color: goldenrod;
 }
-
-#foldbtn {
+#foldbtn, #callbtn{
     transition: all 0.3s ease;
 }
+
+
+
+
+/*TABLE STUFF*/
+
+#chapter-6-thegame{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+#beat-06-thetable {
+  width: 80%;
+  position: relative;
+  background-color: green;
+  height: 80%;
+  border-radius: 350px;
+  border: 39px solid rgb(8, 70, 4);
+}
+
+.card-stack{
+  position: relative;
+  left: 20%;
+  top: 36%;
+}
+
+.card{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.card img {
+  width: 100px;
+  height: auto;
+}
+
+
+
+
+
 
 
 
